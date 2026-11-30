@@ -1,6 +1,8 @@
 # NodeVelo
 
-A personal cycling coach built on [Intervals.icu](https://intervals.icu).
+A local cycling coach that uses your [Intervals.icu](https://intervals.icu) rides to plan and adjust training.
+
+[Run locally](#run-locally) · [How coaching works](#the-coaching-model) · [Feature guide](FEATURES.md)
 
 Intervals.icu holds the rides, physiology, and calendar. NodeVelo adds the coaching logic:
 evaluate how a session was executed, track patterns across rides, choose the next training focus,
